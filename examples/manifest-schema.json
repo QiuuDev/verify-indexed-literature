@@ -1,0 +1,41 @@
+{
+  "collection_topic": "Contoh: Deteksi Cyberbullying Bahasa Indonesia",
+  "generated_at": "2026-12-02",
+  "verified_count": 1,
+  "unverified_candidates_count": 0,
+  "verified_articles": [
+    {
+      "id": "art-001",
+      "title": "Contoh Judul Artikel Terverifikasi",
+      "authors": ["Penulis Pertama", "Penulis Kedua"],
+      "year": 2024,
+      "doi": "10.0000/contoh.2024.001",
+      "publisher_landing_url": "https://example-journal.org/article/001",
+      "journal": {
+        "title": "Contoh Nama Jurnal Resmi",
+        "issn": "1234-5678",
+        "e_issn": "8765-4321",
+        "index_source": "SINTA",
+        "official_rank_or_status": "SINTA 2",
+        "coverage_note": "Terverifikasi aktif mencakup tahun terbit 2024",
+        "official_evidence_url": "https://sinta.kemdikbud.go.id/journals/profile/0000",
+        "evidence_access_date": "2026-12-02"
+      },
+      "relevance": {
+        "observed_results": "Ringkasan temuan aktual yang benar-benar ada di dalam paper.",
+        "proposed_use": "Rencana penggunaan atau perbandingan pada riset pengguna."
+      },
+      "full_text": {
+        "status": "DOWNLOADED_LAWFUL",
+        "source_type": "OPEN_PUBLISHER_ENDPOINT",
+        "local_path": "verified_pdfs/art-001-contoh-artikel.pdf",
+        "pdf_signature_valid": true,
+        "parseable": true,
+        "page_count": 10,
+        "first_page_matched": true,
+        "sha256": "isi-hash-sha256-pdf-asli"
+      }
+    }
+  ],
+  "unverified_candidates": []
+}
